@@ -39,9 +39,6 @@ const userRoutes = require('./routes/users');
 app.use('/api/users', userRoutes);
 const postRoutes = require('./routes/posts');
 app.use('/api/posts', postRoutes);
-const chatbotRoutes = require('./routes/chatbot');
-app.use('/api/chatbot', chatbotRoutes);
-
 app.use('/uploads', express.static('uploads'));
 
 // Start the server
